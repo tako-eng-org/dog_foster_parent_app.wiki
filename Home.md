@@ -1,1 +1,1 @@
-Welcome to the satooya_animal_app wiki!
+Welcome to the dog_foster_parent_app wiki!
