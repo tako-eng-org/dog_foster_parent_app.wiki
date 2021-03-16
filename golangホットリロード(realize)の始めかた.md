@@ -1,3 +1,5 @@
+現在、インストールまでをdocker-entrypoint.shに含めているためこの手順は不要。
+手動で実行する際は以下にように使用する。
 realize（golangホットリロード）の始めかた
 ```bash
 $ realize start
